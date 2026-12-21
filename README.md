@@ -2,7 +2,7 @@
 
 A little Android app for answering one of life's more important mathematical questions: Which pizza gives you the most pizza for your money?
 
-’Zanomics is a combination of ’za, nom and economics. Because if you're going to do maths before dinner, it might as well be delicious maths.
+’Zanomics is a combination of ’za, nom and economics. Because if you're going to do maths before dinner, it might as well be delicious.
 
 Author: ksaj
 Current version: 1.6
