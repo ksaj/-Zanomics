@@ -33,7 +33,9 @@ What does it do?
 - Automatically adapts to screen dimensions and light or dark colour schemes.
 - Works offline, with no advertising, accounts or network permissions.
 There is deliberately no slice counter. How someone chooses to cut a pizza doesn't change how much pizza you're getting!
-How to use it
+
+# How to use it
+
 1. Select Round or Square for each pizza. The Square option also handles rectangles: simply enter different width and height values.
 2. Tap the top of a round pizza to increase its diameter, or the bottom to decrease it. For rectangular pizzas, the top and bottom adjust the height, while the left and right adjust the width.
 3. Alternatively, type the dimensions into the fields beneath the pizzas.
