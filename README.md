@@ -1,4 +1,4 @@
-# ’Zanomics 🍕
+# ’Zanomics
 ## More pizza for your dough.
 
 A little Android app for answering one of life's more important mathematical questions: Which pizza gives you the most pizza for your money?
