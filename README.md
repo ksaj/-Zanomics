@@ -72,7 +72,7 @@ assets/index.html	Complete calculator, interface, graphics and embedded branding
 assets/banner.jpg	Horizontal branding artwork.
 assets/splash.jpg	Launch artwork.
 res/drawable/icon.png	Android launcher icon.
-MainA.java	Readable Android wrapper source, adapted from the working Boozer wrapper.
+MainA.java	Readable Android wrapper source, adapted from the working Boozer wrapper (an earlier project.)
 AndroidManifest.xml	Android package configuration reference.
 repackage.py	Packaging and signing script used for v1.6.
 verify.py	APK structure and v2 signature verification.
