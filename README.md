@@ -5,12 +5,12 @@ A little Android app for answering one of life's more important mathematical que
 ’Zanomics is a combination of ’za, nom and economics. Because if you're going to do maths before dinner, it might as well be delicious.
 
 Author: ksaj
-Current version: 1.6
+Current version: 1.7
 Platform: Android 8.0 or newer (target SDK 35 / Android 15)
 Distribution: Personal, sideloadable Android app. Not distributed through Google Play.
 Screenshot
 <p align="center">
-  <img src="screenshot.jpg" alt="Actual ’Zanomics v1.6 screenshot from my Android phone, comparing 12-inch and 16-inch round pizzas" width="360">
+  <img src="screenshot.jpg" alt="Actual ’Zanomics v1.7 screenshot from my Android phone, comparing 12-inch and 16-inch round pizzas" width="360">
 </p>’Zanomics v1.6 running on my phone. Both pizzas, their controls and the live results fit on a single portrait screen.
 Why?
 Ever stood in front of a pizza menu trying to decide whether the large pizza really is a better deal than the medium? The price difference is easy enough to figure out, but the difference in the amount of pizza is considerably less intuitive.
@@ -62,7 +62,7 @@ The cheapest pizza on the menu isn't necessarily the cheapest pizza.
 
 Of course, this is a comparison of surface area, not weight, thickness, topping quantity or quality. A pizza can be mathematically superior and still be a terrible pizza.
 Installation
-Download [Zanomics-1.6.apk](Zanomics-1.6.apk) to your Android phone and open it from your Downloads folder. The APK is signed for sideloading.
+Download [Zanomics-1.6.apk](Zanomics-1.7.apk) to your Android phone and open it from your Downloads folder. The APK is signed for sideloading.
 
 Android may ask you to allow installation of unknown apps from your browser or file manager. You can disable that permission again after installation. If upgrading from an earlier compatible ’Zanomics release, the APK should install over the existing app when the signing certificate matches.
 
