@@ -8,7 +8,8 @@ Author: ksaj
 Current version: 1.7
 Platform: Android 8.0 or newer (target SDK 35 / Android 15)
 Distribution: Personal, sideloadable Android app. Not distributed through Google Play.
-Screenshot
+
+Screenshot:
 <p align="center">
   <img src="screenshot.jpg" alt="Actual ’Zanomics v1.7 screenshot from my Android phone, comparing 12-inch and 16-inch round pizzas" width="360">
 </p>’Zanomics v1.7 running on my phone. Both pizzas, their controls and the live results fit on a single portrait screen.
