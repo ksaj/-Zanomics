@@ -11,7 +11,7 @@ Distribution: Personal, sideloadable Android app. Not distributed through Google
 Screenshot
 <p align="center">
   <img src="screenshot.jpg" alt="Actual ’Zanomics v1.7 screenshot from my Android phone, comparing 12-inch and 16-inch round pizzas" width="360">
-</p>’Zanomics v1.6 running on my phone. Both pizzas, their controls and the live results fit on a single portrait screen.
+</p>’Zanomics v1.7 running on my phone. Both pizzas, their controls and the live results fit on a single portrait screen.
 Why?
 Ever stood in front of a pizza menu trying to decide whether the large pizza really is a better deal than the medium? The price difference is easy enough to figure out, but the difference in the amount of pizza is considerably less intuitive.
 
